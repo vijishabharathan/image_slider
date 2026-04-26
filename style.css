@@ -1,0 +1,124 @@
+/* General Styles */
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background-color: black;
+    background-size: cover;
+    background-position: center;
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height:100vh;
+}
+
+/* THE FIX: Slider Container */
+.slider-container {
+    position: relative; /* This is the anchor for the arrows */
+    width: 900px;
+    margin: 50px auto;
+    border-radius: 10px;
+    overflow: hidden; /* Keeps everything tidy */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.slider-container img {
+    width: 900px;
+    height: 600px;
+    display: block;
+    object-fit: cover;
+}
+
+/* Arrows */
+.arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 999; /* Higher than image */
+    
+    width: 50px;
+    height: 50px;
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    line-height: 50px;
+    font-size: 24px;
+    border-radius: 50%;
+    transition: background 0.3s, transform 0.3s;
+}
+
+.arrow:hover {
+    background: rgba(0, 0, 0, 0.9);
+    transform: translateY(-50%) scale(1.1);
+    color: white;
+    text-decoration: none;
+}
+
+.left { left: 20px; }
+.right { right: 20px; }
+
+/* Text Content */
+.wel {
+    max-width: 500px;
+    margin: 40px auto;
+    text-align: justify;
+    line-height: 1.6;
+    font-size: 28px;
+    color: white;
+    text-shadow: 0 0 10px rgb(15, 15, 17);
+   
+}
+
+/* Button Styles */
+.btn-container { text-align: center; margin: 20px; }
+.btn {
+    display: inline-block;
+    padding: 15px 35px;
+    background: #dde0e4;
+    color: #333 !important;
+    text-decoration: none !important;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+.btn:hover {
+    background: linear-gradient(45deg, #5a6fd1, #6a3fa0);
+    color: white !important;
+    transform: translateY(-3px);
+}
+.overlay {
+    height: 100%;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.6);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container {
+    text-align: center;
+    color: white;
+    padding: 40px;
+}
+h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+.content-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;   /* space between items */
+   
+    }
+.side-img {
+    width: 200px;
+    height: auto;
+    opacity: 0.8;
+}
+.side-img {
+    filter: drop-shadow(0 0 10px gold);
+}
